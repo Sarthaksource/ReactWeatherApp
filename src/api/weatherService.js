@@ -1,4 +1,4 @@
-const apiKey = import.meta.env.VITE_OPENWEATHER_API_KEY;
+const apiKey = process.env.VITE_OPENWEATHER_API_KEY;
 
 export const getWeatherIconUrl = (iconCode) => `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
 
